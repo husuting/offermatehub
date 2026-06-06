@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/License-MIT-blue" alt="라이선스">
+  <img src="https://img.shields.io/badge/License-CC%20BY--NC--ND%204.0-lightgrey" alt="라이선스">
   <img src="https://img.shields.io/badge/PRs-Welcome-brightgreen" alt="PR 환영">
   <img src="https://img.shields.io/badge/Platform-WeChat%20Mini%20Program-07C160" alt="플랫폼">
   <img src="https://img.shields.io/badge/Price-Free-success" alt="가격">
@@ -163,7 +163,7 @@
 
 ## 📄 라이선스
 
-MIT License © 2026 OfferMateHub
+CC BY-NC-ND 4.0 © 2026 OfferMateHub
 
 ---
 

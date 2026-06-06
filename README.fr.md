@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/License-MIT-blue" alt="Licence">
+  <img src="https://img.shields.io/badge/License-CC%20BY--NC--ND%204.0-lightgrey" alt="Licence">
   <img src="https://img.shields.io/badge/PRs-Welcome-brightgreen" alt="PRs Bienvenus">
   <img src="https://img.shields.io/badge/Platform-WeChat%20Mini%20Program-07C160" alt="Plateforme">
   <img src="https://img.shields.io/badge/Price-Free-success" alt="Prix">
@@ -163,7 +163,7 @@ Quelle marge de progression ? Quelle est la culture technique de l'équipe ? Que
 
 ## 📄 Licence
 
-Licence MIT © 2026 OfferMateHub
+CC BY-NC-ND 4.0 © 2026 OfferMateHub
 
 ---
 

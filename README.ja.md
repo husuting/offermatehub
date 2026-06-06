@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/License-MIT-blue" alt="ライセンス">
+  <img src="https://img.shields.io/badge/License-CC%20BY--NC--ND%204.0-lightgrey" alt="ライセンス">
   <img src="https://img.shields.io/badge/PRs-Welcome-brightgreen" alt="PR歓迎">
   <img src="https://img.shields.io/badge/Platform-WeChat%20Mini%20Program-07C160" alt="プラットフォーム">
   <img src="https://img.shields.io/badge/Price-Free-success" alt="価格">
@@ -163,7 +163,7 @@
 
 ## 📄 ライセンス
 
-MIT License © 2026 OfferMateHub
+CC BY-NC-ND 4.0 © 2026 OfferMateHub
 
 ---
 
